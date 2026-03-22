@@ -1,0 +1,15 @@
+print("[BOOT] Cargando KekOS...")
+-- cargar librerías
+require("lib.log")
+require("lib.fs")
+require("shell")
+print("[BOOT] KekOS Listo.")
+local term = require("term")
+
+term.clear()
+term.setCursor(20,1)
+print("## KekOS ##")
+term.setCursor(1,1)
+print("crediots a detergentexddd y keqing9093 (discord)")
+print("wiki: https://github.com/woodyrookie/KekOS/wiki")
+shell.execute("/bin/shell.lua")
